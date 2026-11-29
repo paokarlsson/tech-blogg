@@ -9,6 +9,15 @@ navigationen. Roten `/` innehåller ingen egen sida — den avgör besökarens
 webbläsarspråk med JavaScript och skickar vidare till `/sv/` eller `/en/`
 (fallback är svenska).
 
+## Ikon och webapp
+
+`src/icons/icon.svg` är sajtens ikon (en överstruken nolla) och källan till
+PNG-varianterna bredvid. `src/manifest.webmanifest` och `src/sw.js` gör sajten
+installerbar; service workern hämtar alltid från nätet först och faller tillbaka
+på cachen offline. Allt kopieras oförändrat till `_site/` (se `.eleventy.js`),
+och `base.njk` länkar in ikonen och manifestet på varje sida. Höj cachenamnet i
+`sw.js` när förcachelistan ändras.
+
 ## Skriv ett nytt inlägg
 
 1. Skapa `src/sv/posts/YYYY-MM-DD-slug.md` med front matter:

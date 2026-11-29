@@ -24,6 +24,10 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/CNAME");
+  // Ikon, manifest och service worker gör sajten installerbar som webapp.
+  eleventyConfig.addPassthroughCopy("src/icons");
+  eleventyConfig.addPassthroughCopy("src/manifest.webmanifest");
+  eleventyConfig.addPassthroughCopy("src/sw.js");
 
   eleventyConfig.addCollection("posts_sv", (collectionApi) =>
     collectionApi.getFilteredByGlob("src/sv/posts/*.md").sort((a, b) => b.date - a.date)
