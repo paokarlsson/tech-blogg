@@ -14,6 +14,11 @@
 <meta name="color-scheme" content="light dark">
 <title>{% if title %}{{ title }} – {% endif %}{{ metadata.title }}</title>
 <meta name="description" content="{{ description or t.siteDescription }}">
+<meta name="theme-color" content="#eef1f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131a24" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="/css/style.css">
 <link rel="canonical" href="{{ metadata.url }}{{ page.url }}">
 <link rel="alternate" hreflang="sv" href="{{ metadata.url }}{{ svUrl }}">
@@ -35,5 +40,9 @@
 </nav>
 {{ content | safe }}
 <footer><div class="wrap">{{ metadata.title }} — {{ t.siteDescription }}</div></footer>
+<script>
+// Service workern gör bloggen installerbar och läsbar offline (src/sw.js).
+if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("{{ '/sw.js' | url }}"));
+</script>
 </body>
 </html>
