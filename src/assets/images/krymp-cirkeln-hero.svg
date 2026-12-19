@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs><radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f0b656" stop-opacity=".55"/><stop offset="1" stop-color="#f0b656" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="600" fill="#12192a"/>
+<line x1="576.8" y1="476.8" x2="223.2" y2="476.8" stroke="rgba(255,255,255,.14)" stroke-width="1"/>
+<line x1="223.2" y1="476.8" x2="223.2" y2="123.2" stroke="rgba(255,255,255,.14)" stroke-width="1"/>
+<line x1="223.2" y1="123.2" x2="576.8" y2="123.2" stroke="rgba(255,255,255,.14)" stroke-width="1"/>
+<line x1="576.8" y1="123.2" x2="576.8" y2="476.8" stroke="rgba(255,255,255,.14)" stroke-width="1"/>
+<line x1="650.0" y1="300.0" x2="150.0" y2="300.0" stroke="rgba(255,255,255,.14)" stroke-width="1"/>
+<line x1="576.8" y1="476.8" x2="223.2" y2="123.2" stroke="rgba(255,255,255,.14)" stroke-width="1"/>
+<line x1="400.0" y1="550.0" x2="400.0" y2="50.0" stroke="rgba(255,255,255,.14)" stroke-width="1"/>
+<line x1="223.2" y1="476.8" x2="576.8" y2="123.2" stroke="rgba(255,255,255,.14)" stroke-width="1"/>
+<line x1="650.0" y1="300.0" x2="495.7" y2="531.0" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="631.0" y1="395.7" x2="400.0" y2="550.0" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="576.8" y1="476.8" x2="304.3" y2="531.0" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="495.7" y1="531.0" x2="223.2" y2="476.8" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="400.0" y1="550.0" x2="169.0" y2="395.7" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="304.3" y1="531.0" x2="150.0" y2="300.0" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="223.2" y1="476.8" x2="169.0" y2="204.3" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="169.0" y1="395.7" x2="223.2" y2="123.2" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="150.0" y1="300.0" x2="304.3" y2="69.0" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="169.0" y1="204.3" x2="400.0" y2="50.0" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="223.2" y1="123.2" x2="495.7" y2="69.0" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="304.3" y1="69.0" x2="576.8" y2="123.2" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="400.0" y1="50.0" x2="631.0" y2="204.3" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="495.7" y1="69.0" x2="650.0" y2="300.0" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="576.8" y1="123.2" x2="631.0" y2="395.7" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<line x1="631.0" y1="204.3" x2="576.8" y2="476.8" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+<rect x="150" y="50" width="500" height="500" fill="none" stroke="rgba(255,255,255,.08)"/>
+<circle cx="400" cy="300" r="250" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="2"/>
+<circle cx="400" cy="300" r="190" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" stroke-dasharray="6.0 6"/>
+<circle cx="400" cy="300" r="135" fill="none" stroke="rgba(255,255,255,0.26)" stroke-width="1.5" stroke-dasharray="4.5 6"/>
+<circle cx="400" cy="300" r="88" fill="none" stroke="rgba(255,255,255,0.34)" stroke-width="1.5" stroke-dasharray="3.0 6"/>
+<circle cx="400" cy="300" r="120" fill="url(#g)"/>
+<circle cx="400" cy="300" r="48" fill="rgba(240,182,86,.12)" stroke="#f0b656" stroke-width="3"/>
+<circle cx="650.0" cy="300.0" r="4" fill="#f0b656" opacity=".7"/>
+<circle cx="576.8" cy="476.8" r="4" fill="#f0b656" opacity=".7"/>
+<circle cx="400.0" cy="550.0" r="4" fill="#f0b656" opacity=".7"/>
+<circle cx="223.2" cy="476.8" r="4" fill="#f0b656" opacity=".7"/>
+<circle cx="150.0" cy="300.0" r="4" fill="#f0b656" opacity=".7"/>
+<circle cx="223.2" cy="123.2" r="4" fill="#f0b656" opacity=".7"/>
+<circle cx="400.0" cy="50.0" r="4" fill="#f0b656" opacity=".7"/>
+<circle cx="576.8" cy="123.2" r="4" fill="#f0b656" opacity=".7"/>
+<circle cx="400" cy="300" r="5" fill="#f0b656"/>
+</svg>
